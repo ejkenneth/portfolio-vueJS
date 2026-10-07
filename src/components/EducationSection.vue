@@ -22,7 +22,23 @@
 
             <h3 class="text-lg font-bold text-gray-800 mb-2">Licence en Informatique</h3>
             <h4 class="text-base font-semibold text-gray-700 mb-3">
-              ENEAM (École Nationale d'Économie Appliquée et de Management) - UAC
+              <a
+                href="https://eneam.uac.bj"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-blue-600 hover:text-blue-800 hover:underline underline-offset-2 transition-colors"
+              >
+                ENEAM<i class="fas fa-external-link-alt text-[10px] ml-1 align-middle"></i>
+              </a>
+              (École Nationale d'Économie Appliquée et de Management) -
+              <a
+                href="https://uac.bj"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-blue-600 hover:text-blue-800 hover:underline underline-offset-2 transition-colors"
+              >
+                UAC<i class="fas fa-external-link-alt text-[10px] ml-1 align-middle"></i>
+              </a>
             </h4>
             <p class="text-gray-600 text-sm leading-relaxed">
               Formation en Informatique de Gestion (Analyse Informatique et Programmation).
@@ -37,13 +53,29 @@
               </div>
               <div>
                 <span class="text-sm font-semibold text-purple-700">Master</span>
-                <div class="text-xs text-gray-500">2023 - Présent</div>
+                <div class="text-xs text-gray-500">2023 - 2025</div>
               </div>
             </div>
 
             <h3 class="text-lg font-bold text-gray-800 mb-2">Master en Informatique</h3>
             <h4 class="text-base font-semibold text-gray-700 mb-3">
-              IFRI (Institut de Formation et de Recherche en Informatique) - UAC
+              <a
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-purple-600 hover:text-purple-800 hover:underline underline-offset-2 transition-colors"
+              >
+                IFRI<i class="fas fa-external-link-alt text-[10px] ml-1 align-middle"></i>
+              </a>
+              (Institut de Formation et de Recherche en Informatique) -
+              <a
+                href="https://uac.bj"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-purple-600 hover:text-purple-800 hover:underline underline-offset-2 transition-colors"
+              >
+                UAC<i class="fas fa-external-link-alt text-[10px] ml-1 align-middle"></i>
+              </a>
             </h4>
             <p class="text-gray-600 text-sm leading-relaxed">
               Spécialisation en Génie Logiciel (développement avancé et architecture logicielle).

@@ -95,7 +95,7 @@ export default {
       socials: [
         {
           name: 'GitHub',
-          url: 'https://github.com',
+          url: 'https://github.com/ejkenneth',
           icon: '/assets/icons/github.svg', // Chemin vers image GitHub
         },
         {

@@ -1,35 +1,38 @@
 <template>
   <header
-    class="fixed top-0 left-0 right-0 z-50 bg-white backdrop-blur-sm border-b border-gray-200"
+    class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-200"
   >
-    <nav class="container mx-auto px-6 md:px-12 lg:px-16 py-4">
+    <nav class="container mx-auto px-4 sm:px-6 md:px-12 lg:px-16 py-3 md:py-4">
       <div class="flex items-center justify-between">
-        <a href="#hero" class="text-2xl font-bold text-gradient"> &lt;Dev/&gt; </a>
+        <router-link to="/" class="text-xl sm:text-2xl font-bold text-gradient" @click="closeMenu">
+          &lt;Dev/&gt;
+        </router-link>
 
-        <!-- Desktop Navigation -->
-        <ul class="hidden md:flex space-x-6">
+        <!-- Navigation desktop -->
+        <ul class="hidden md:flex items-center space-x-2 lg:space-x-6">
           <li v-for="item in navItems" :key="item.id">
-            <a
+            <router-link
               v-if="item.id !== 4"
-              :href="item.to"
+              :to="item.to"
               class="text-gray-700 hover:text-blue-600 transition-colors px-3 py-2 rounded-lg hover:bg-gray-100 text-base font-medium"
             >
               {{ item.label }}
-            </a>
-            <a
+            </router-link>
+            <router-link
               v-else
-              :href="item.to"
-              class="text-white bg-blue-600 hover:bg-blue-700 transition-all px-6 py-2.5 rounded-lg font-medium shadow-sm hover:shadow-md text-base"
+              :to="item.to"
+              class="text-white bg-blue-600 hover:bg-blue-700 transition-all px-5 lg:px-6 py-2.5 rounded-lg font-medium shadow-sm hover:shadow-md text-base"
             >
               {{ item.label }}
-            </a>
+            </router-link>
           </li>
         </ul>
 
-        <!-- Mobile Menu Button -->
+        <!-- Bouton menu mobile -->
         <button
-          class="md:hidden text-gray-700 hover:text-accent transition-colors"
+          class="md:hidden p-2 -mr-2 text-gray-700 hover:text-blue-600 transition-colors"
           aria-label="Toggle menu"
+          :aria-expanded="isMenuOpen"
           @click="toggleMenu"
         >
           <svg
@@ -57,13 +60,21 @@
         </button>
       </div>
 
-      <!-- Mobile Navigation -->
+      <!-- Navigation mobile -->
       <transition name="slide-fade">
-        <ul v-if="isMenuOpen" class="md:hidden mt-4 space-y-3 pb-4">
+        <ul
+          v-if="isMenuOpen"
+          class="md:hidden mt-3 pb-3 space-y-1 max-h-[calc(100vh-5rem)] overflow-y-auto"
+        >
           <li v-for="item in navItems" :key="item.id">
             <router-link
               :to="item.to"
-              class="block text-gray-700 hover:text-accent transition-colors duration-300 py-2 text-base"
+              class="block py-3 px-3 rounded-lg text-base font-medium transition-colors"
+              :class="
+                item.id === 4
+                  ? 'text-white bg-blue-600 hover:bg-blue-700 text-center mt-2'
+                  : 'text-gray-700 hover:text-blue-600 hover:bg-gray-100'
+              "
               @click="closeMenu"
             >
               {{ item.label }}
@@ -89,6 +100,11 @@ export default {
       ],
     }
   },
+  watch: {
+    $route() {
+      this.closeMenu()
+    },
+  },
   methods: {
     toggleMenu() {
       this.isMenuOpen = !this.isMenuOpen
@@ -104,11 +120,9 @@ export default {
 .slide-fade-enter-active {
   transition: all 0.3s ease-out;
 }
-
 .slide-fade-leave-active {
   transition: all 0.2s cubic-bezier(1, 0.5, 0.8, 1);
 }
-
 .slide-fade-enter-from,
 .slide-fade-leave-to {
   transform: translateY(-10px);

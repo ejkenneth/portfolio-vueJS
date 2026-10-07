@@ -17,7 +17,7 @@
 
         <!-- Content -->
         <div class="order-1 md:order-2">
-          <h3 class="text-2xl font-semibold mb-4 text-gray-800">Développeur Junior Fullstack</h3>
+          <h3 class="text-2xl font-semibold mb-4 text-gray-800">Développeur Fullstack</h3>
           <p class="text-gray-600 mb-5 leading-relaxed text-base">
             Ingénieur logiciel en formation à l'IFRI (Institut de Formation et de Recherche en
             Informatique) et diplomé de l'ENEAM (École Nationale d'Électricité et de Mécanique), je

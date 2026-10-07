@@ -17,9 +17,9 @@
 
         <!-- Content -->
         <div class="order-1 md:order-2">
-          <h3 class="text-2xl font-semibold mb-4 text-gray-800">Développeur Junior Fullstack</h3>
+          <h3 class="text-2xl font-semibold mb-4 text-gray-800">Développeur Fullstack</h3>
           <p class="text-gray-600 mb-5 leading-relaxed text-base">
-            Développeur junior motivé, je m’intéresse au développement d’applications web et à la
+            Développeur fullstack motivé, je m’intéresse au développement d’applications web et à la
             mise en place de solutions fonctionnelles et bien structurées. J’aime participer à des
             projets concrets qui me permettent d’apprendre, de progresser et de mettre en pratique
             mes compétences techniques. Sérieux et impliqué, je cherche à évoluer dans un
