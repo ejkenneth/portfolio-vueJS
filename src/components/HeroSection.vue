@@ -23,7 +23,8 @@
           </h1>
 
           <p class="text-lg md:text-xl text-slate-300 mb-8 max-w-2xl mx-auto md:mx-0">
-            Passionné par la création d'applications web modernes et performantes.
+            Passionné par la création d'applications web modernes et performantes, ainsi que par la
+            manipulation et le traitement des données.
           </p>
 
           <div class="flex flex-wrap gap-4 justify-center md:justify-start">

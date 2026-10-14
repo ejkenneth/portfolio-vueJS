@@ -17,17 +17,20 @@
 
         <!-- Content -->
         <div class="order-1 md:order-2">
-          <h3 class="text-2xl font-semibold mb-4 text-gray-800">Développeur Fullstack</h3>
+          <h3 class="text-2xl font-semibold mb-4 text-gray-800">
+            Ingénieur Logiciel - Développeur Fullstack
+          </h3>
           <p class="text-gray-600 mb-5 leading-relaxed text-base">
-            Ingénieur logiciel en formation à l'IFRI (Institut de Formation et de Recherche en
-            Informatique) et diplomé de l'ENEAM (École Nationale d'Électricité et de Mécanique), je
-            me spécialise dans la création d'interfaces web et le développement d'applications
-            modernes et dynamiques.
+            Titulaire d'un Master en Informatique, spécialité Génie Logiciel, obtenu à l'IFRI
+            (Institut de Formation et de Recherche en Informatique - UAC) après une Licence à
+            l'ENEAM, je conçois et développe des applications web modernes, performantes et bien
+            structurées.
           </p>
           <p class="text-gray-600 mb-6 leading-relaxed text-base">
-            J'aime apprendre de nouvelles technologies et relever des défis techniques. Mon objectif
-            est de créer des expériences utilisateur exceptionnelles tout en maintenant un code
-            propre et maintenable.
+            Entre stages, projets freelance et certifications (DevOps, Cloud, Agile, Data
+            Engineering), j'ai appris à mener un projet de l'analyse du besoin jusqu'à la livraison.
+            J'accorde autant d'importance à un code propre et maintenable qu'à une expérience
+            utilisateur soignée.
           </p>
           <div class="mt-8">
             <router-link
